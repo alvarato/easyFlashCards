@@ -29,12 +29,13 @@ export default function TabLayout() {
       }}
     >
       <Tabs.Screen
-        name="index"
+        name="decks"
         options={{
           title: t("home.navigation"),
+          headerShown: false, // la cabecera la pone la pila de mazos
           tabBarIcon: ({ color, focused }) => (
             <Ionicons
-              name={focused ? "home" : "home-outline"}
+              name={focused ? "card" : "card-outline"}
               size={24}
               color={color}
             />
@@ -42,12 +43,13 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="newDeck"
+        name="books"
         options={{
-          title: t("newDeck.navigation"),
+          title: t("books.navigation"),
+          headerShown: false, // la cabecera la pone la pila de mazos
           tabBarIcon: ({ color, focused }) => (
             <Ionicons
-              name={focused ? "create" : "create-outline"}
+              name={focused ? "book" : "book-outline"}
               size={24}
               color={color}
             />

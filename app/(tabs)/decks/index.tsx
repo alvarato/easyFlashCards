@@ -100,7 +100,7 @@ export default function HomeScreen() {
         items={decks}
         searchKeys={["value"]}
         onResults={setFilteredDecks}
-        placeholder={t("home.searchPlaceholder")}
+        placeholder={t("general.searchPlaceholder")}
       />
       <ScrollView>
         {!settings?.advance ? (
@@ -130,6 +130,7 @@ export default function HomeScreen() {
       </ScrollView>
       {advanceStudy.length > 0 && 
       <CustomButton text={t("general.start")} onPress={startAdvanceStudy} />}
+      <CustomButton text={t("home.newDeck")} onPress={() => router.push("/decks/newDeck")} />
     </View>
   );
 }

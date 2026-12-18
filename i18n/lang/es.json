@@ -4,8 +4,58 @@
     "title": "Mazos",
     "emptyDeck": "No hay mazos disponibles",
     "askDeleteDeck": "¿Estás seguro de que quieres eliminar este mazo?",
-    "searchPlaceholder": "Buscar",
-    "selectDeck": "Selecciona los mazos para estudiar"
+    "selectDeck": "Selecciona los mazos para estudiar",
+    "newDeck": "Nuevo mazo"
+  },
+  "books": {
+    "navigation": "Libros",
+    "title": "Libros",
+    "emptyBooks": "No hay libros disponibles",
+    "askDeleteBook": "¿Estás seguro de que quieres eliminar este libro?",
+    "newBook": {
+      "new": "Nuevo Libro",
+      "uploadJson": "Cargar Json",
+      "manualInput": "Pegar / Escribir texto",
+      "navigation": "Nuevo Libro",
+      "step1": "1. Elige las opciones y copia el prompt. Pégalo en tu IA.",
+      "step2": "2. Copia la respuesta de la IA (el JSON completo) y pégala aquí.",
+      "optionLevel": "Nivel",
+      "optionStyle": "Estilo",
+      "optionLength": "Longitud",
+      "everydayVocab": "Vocabulario cotidiano (palabras frecuentes y repetidas)",
+      "topicPlaceholder": "Tema (opcional). Si lo dejas vacío, la IA elige uno",
+      "copyPrompt": "Copiar prompt",
+      "promptCopied": "Prompt copiado. Pégalo en tu IA.",
+      "jsonPlaceholder": "Pega aquí la respuesta de la IA",
+      "paste": "Pegar",
+      "save": "Guardar historia",
+      "invalidJson": "No se pudo guardar la historia",
+      "savedWithMissing": "Historia guardada. Palabras sin vocabulario:",
+      "targetLang": "Idioma que estudias",
+      "nativeLang": "Idioma de traducción",
+      "style": {
+        "casual": "Casual",
+        "formal": "Formal",
+        "mixed": "Mixto"
+      },
+      "length": {
+        "short": "Corta (~4 págs.)",
+        "medium": "Media (~7 págs.)",
+        "long": "Larga (10 págs.)"
+      },
+
+      "showES": "Mostrar ES",
+      "hideES": "Ocultar ES",
+      "page": "Página",
+      "prev": "← Anterior",
+      "next": "Siguiente →",
+      "notRegistered": "Palabra no registrada en el vocabulario de esta historia",
+      "notFound": "No se encontró la historia."
+    },
+    "reading": {
+      "page": "pagina",
+      "showText": "Ver Traduccion"
+    }
   },
   "settings": {
     "navigation": "Ajustes",
@@ -64,11 +114,13 @@
   },
   "general": {
     "getCameraPermiss": "Permitir acceso a la cámara",
+    "searchPlaceholder": "Buscar",
     "accept": "Aceptar",
     "cancel": "Cancelar",
     "save": "Guardar",
     "back": "Volver",
     "next": "Siguiente",
+    "prev": "Anterior",
     "finish": "Finalizar",
     "total": "Total:",
     "start": "Comenzar",

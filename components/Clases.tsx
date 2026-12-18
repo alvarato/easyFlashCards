@@ -14,3 +14,10 @@ export interface OptionSelect {
   label: string;
   value: string | number;
 }
+
+export type Book = {
+  id: number;
+  title: string;
+  createdAt: string;
+  lastPage: number;
+};
