@@ -17,6 +17,7 @@ import {
 import CustomButton from "@/components/shared/utils/CustomButton";
 import CustomSelect from "@/components/shared/utils/CustomSelect";
 import { OptionRow } from "@/components/shared/utils/OptionRow";
+import { copyPromptAndOpenAi } from "@/components/shared/utils/aiProvider";
 import { globalStyles } from "@/styles/Styles";
 import { theme } from "@/styles/Theme";
 import * as Clipboard from "expo-clipboard";
@@ -73,8 +74,10 @@ export function DeckPromptGenerator({
   };
 
   const handleCopyPrompt = async () => {
-    await Clipboard.setStringAsync(buildDeckPrompt(options));
-    Alert.alert(t("newDeck.ai.promptCopied"));
+    const result = await copyPromptAndOpenAi(buildDeckPrompt(options));
+    if (result === "copied") {
+      Alert.alert(t("newDeck.ai.promptCopied"));
+    }
   };
 
   const handlePaste = async () => {

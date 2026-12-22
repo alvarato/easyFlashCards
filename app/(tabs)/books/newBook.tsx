@@ -18,6 +18,7 @@ import { createBook } from "@/components/db/booksDB";
 import CustomButton from "@/components/shared/utils/CustomButton";
 import CustomSelect from "@/components/shared/utils/CustomSelect";
 import { OptionRow } from "@/components/shared/utils/OptionRow";
+import { copyPromptAndOpenAi } from "@/components/shared/utils/aiProvider";
 import { globalStyles } from "@/styles/Styles";
 import { theme } from "@/styles/Theme";
 import { Ionicons } from "@expo/vector-icons";
@@ -84,8 +85,10 @@ export default function NewBookScreen() {
   };
 
   const handleCopyPrompt = async () => {
-    await Clipboard.setStringAsync(buildBookPrompt(options));
-    Alert.alert(t("books.newBook.promptCopied"));
+    const result = await copyPromptAndOpenAi(buildBookPrompt(options));
+    if (result === "copied") {
+      Alert.alert(t("books.newBook.promptCopied"));
+    }
   };
 
   const handlePaste = async () => {

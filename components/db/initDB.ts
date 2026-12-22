@@ -147,6 +147,50 @@ export function initDatabase() {
     currentVersion = 6;
     db.execSync(`PRAGMA user_version = 6;`);
   }
+
+  // Version 7: Practice (Language Trainer) sessions, recurring errors, and progress history
+  if (currentVersion < 7) {
+    db.execSync(`
+      CREATE TABLE IF NOT EXISTS trainer_sessions (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        targetLang TEXT NOT NULL,
+        nativeLang TEXT NOT NULL,
+        topic TEXT NOT NULL,
+        content TEXT NOT NULL,
+        lastScore INTEGER,
+        lastTotal INTEGER,
+        createdAt TEXT DEFAULT (datetime('now'))
+      );
+
+      CREATE TABLE IF NOT EXISTS trainer_errors (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        targetLang TEXT NOT NULL,
+        errorKey TEXT NOT NULL,
+        question TEXT NOT NULL,
+        solution TEXT NOT NULL,
+        rule TEXT DEFAULT '',
+        section TEXT DEFAULT '',
+        count INTEGER DEFAULT 1,
+        lastSessionId INTEGER DEFAULT 0,
+        updatedAt TEXT DEFAULT (datetime('now')),
+        UNIQUE(targetLang, errorKey)
+      );
+
+      CREATE TABLE IF NOT EXISTS trainer_progress (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        sessionId INTEGER NOT NULL,
+        targetLang TEXT NOT NULL,
+        topic TEXT NOT NULL,
+        score INTEGER NOT NULL,
+        total INTEGER NOT NULL,
+        completedAt TEXT DEFAULT (datetime('now'))
+      );
+    `);
+
+    console.log("🎯 Trainer tables created.");
+    currentVersion = 7;
+    db.execSync(`PRAGMA user_version = 7;`);
+  }
 }
 
 // 🚨 Runs on module import, guaranteeing the tables are ready
