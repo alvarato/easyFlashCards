@@ -1,12 +1,10 @@
 import { alertListItemButton, ObjetcIdValue } from "@/components/Clases";
 import { textStyles } from "@/styles/Texts";
 import { theme } from "@/styles/Theme";
-import { Ionicons } from "@expo/vector-icons";
-import { Pressable, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { useAlert } from "../alerts/AlertProvider";
 import CustomButtonIcon from "./CustomButtonIcon";
 import CustomButtonText from "./CustomButtonText";
-import { useState } from "react";
 
 interface Props<T extends ObjetcIdValue> {
   items: T[];
@@ -38,8 +36,6 @@ export function CustomListItem<T extends ObjetcIdValue>({
   if (!items || items.length === 0) {
     return <Text style={textStyles.textPrimaryL}>{emptyMessage}</Text>;
   }
-
-  const [star,setStar] = useState<boolean>(false);
 
   const handleOnDelete = async (item: T) => {
     if (onDelete == null) return;

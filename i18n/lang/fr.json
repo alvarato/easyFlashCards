@@ -4,8 +4,53 @@
     "title": "Paquets",
     "emptyDeck": "Aucun paquet disponible",
     "askDeleteDeck": "Es-tu sûr de vouloir supprimer ce paquet ?",
-    "searchPlaceholder": "Rechercher",
-    "selectDeck": "Sélectionne les paquets à étudier"
+    "selectDeck": "Sélectionne les paquets à étudier",
+    "newDeck": "Nouveau paquet"
+  },
+  "books": {
+    "navigation": "Livres",
+    "title": "Livres",
+    "emptyBooks": "Aucun livre disponible",
+    "askDeleteBook": "Es-tu sûr de vouloir supprimer ce livre ?",
+    "newBook": {
+      "new": "Nouveau livre",
+      "uploadJson": "Importer un JSON",
+      "manualInput": "Coller / Écrire du texte",
+      "navigation": "Nouveau livre",
+      "step1": "1. Choisis les options et copie le prompt. Colle-le dans ton IA.",
+      "step2": "2. Copie la réponse de l'IA (le JSON complet) et colle-la ici.",
+      "optionLevel": "Niveau",
+      "optionStyle": "Style",
+      "optionLength": "Longueur",
+      "everydayVocab": "Vocabulaire quotidien (mots fréquents et répétés)",
+      "topicPlaceholder": "Sujet (facultatif). Si laissé vide, l'IA en choisit un",
+      "copyPrompt": "Copier le prompt",
+      "promptCopied": "Prompt copié. Colle-le dans ton IA.",
+      "jsonPlaceholder": "Colle ici la réponse de l'IA",
+      "paste": "Coller",
+      "save": "Enregistrer l'histoire",
+      "invalidJson": "Impossible d'enregistrer l'histoire",
+      "savedWithMissing": "Histoire enregistrée. Mots absents du vocabulaire :",
+      "targetLang": "Langue que tu étudies",
+      "nativeLang": "Langue de traduction",
+      "style": {
+        "casual": "Décontracté",
+        "formal": "Formel",
+        "mixed": "Mixte"
+      },
+      "length": {
+        "short": "Courte (~4 pages)",
+        "medium": "Moyenne (~7 pages)",
+        "long": "Longue (10 pages)"
+      }
+    },
+    "reading": {
+      "page": "Page",
+      "showTranslation": "Afficher la traduction",
+      "hideTranslation": "Masquer la traduction",
+      "notRegistered": "Mot non enregistré dans le vocabulaire de cette histoire",
+      "notFound": "Histoire introuvable."
+    }
   },
   "settings": {
     "navigation": "Paramètres",
@@ -34,6 +79,7 @@
     "newDeck": "Nouveau paquet"
   },
   "deck": {
+    "multipleDecksTitle": "Paquets combinés",
     "edit": {
       "form": "Modifier la carte",
       "title": "Modifier le paquet",
@@ -64,11 +110,13 @@
   },
   "general": {
     "getCameraPermiss": "Autoriser l'accès à la caméra",
+    "searchPlaceholder": "Rechercher",
     "accept": "Accepter",
     "cancel": "Annuler",
     "save": "Enregistrer",
     "back": "Retour",
     "next": "Suivant",
+    "prev": "Précédent",
     "finish": "Terminer",
     "total": "Total :",
     "start": "Commencer",

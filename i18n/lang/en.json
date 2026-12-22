@@ -4,8 +4,53 @@
     "title": "Decks",
     "emptyDeck": "No decks available",
     "askDeleteDeck": "Are you sure you want to delete this deck?",
-    "searchPlaceholder": "Search",
-    "selectDeck": "Select decks for study"
+    "selectDeck": "Select decks for study",
+    "newDeck": "New Deck"
+  },
+  "books": {
+    "navigation": "Books",
+    "title": "Books",
+    "emptyBooks": "No books available",
+    "askDeleteBook": "Are you sure you want to delete this book?",
+    "newBook": {
+      "new": "New Book",
+      "uploadJson": "Upload JSON",
+      "manualInput": "Paste / Type text",
+      "navigation": "New Book",
+      "step1": "1. Choose the options and copy the prompt. Paste it into your AI.",
+      "step2": "2. Copy the AI response (the complete JSON) and paste it here.",
+      "optionLevel": "Level",
+      "optionStyle": "Style",
+      "optionLength": "Length",
+      "everydayVocab": "Everyday vocabulary (frequent and repeated words)",
+      "topicPlaceholder": "Topic (optional). If left empty, the AI chooses one",
+      "copyPrompt": "Copy prompt",
+      "promptCopied": "Prompt copied. Paste it into your AI.",
+      "jsonPlaceholder": "Paste the AI response here",
+      "paste": "Paste",
+      "save": "Save story",
+      "invalidJson": "Could not save story",
+      "savedWithMissing": "Story saved. Words missing from vocabulary:",
+      "targetLang": "Language you are studying",
+      "nativeLang": "Translation language",
+      "style": {
+        "casual": "Casual",
+        "formal": "Formal",
+        "mixed": "Mixed"
+      },
+      "length": {
+        "short": "Short (~4 pages)",
+        "medium": "Medium (~7 pages)",
+        "long": "Long (10 pages)"
+      }
+    },
+    "reading": {
+      "page": "Page",
+      "showTranslation": "Show translation",
+      "hideTranslation": "Hide translation",
+      "notRegistered": "Word not registered in this story's vocabulary",
+      "notFound": "Story not found."
+    }
   },
   "settings": {
     "navigation": "Settings",
@@ -34,6 +79,7 @@
     "newDeck": "New Deck"
   },
   "deck": {
+    "multipleDecksTitle": "Combined Decks",
     "edit": {
       "form": "Edit Card",
       "title": "Edit Deck",
@@ -64,11 +110,13 @@
   },
   "general": {
     "getCameraPermiss": "Allow camera access",
+    "searchPlaceholder": "Search",
     "accept": "Accept",
     "cancel": "Cancel",
     "save": "Save",
     "back": "Back",
     "next": "Next",
+    "prev": "Previous",
     "finish": "Finish",
     "total": "Total:",
     "start": "Start",

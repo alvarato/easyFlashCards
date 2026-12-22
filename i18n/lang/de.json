@@ -4,8 +4,53 @@
     "title": "Stapel",
     "emptyDeck": "Keine Stapel verfügbar",
     "askDeleteDeck": "Möchtest du diesen Stapel wirklich löschen?",
-    "searchPlaceholder": "Suchen",
-    "selectDeck": "Stapel für das Lernen auswählen"
+    "selectDeck": "Stapel für das Lernen auswählen",
+    "newDeck": "Neuer Stapel"
+  },
+  "books": {
+    "navigation": "Bücher",
+    "title": "Bücher",
+    "emptyBooks": "Keine Bücher verfügbar",
+    "askDeleteBook": "Möchtest du dieses Buch wirklich löschen?",
+    "newBook": {
+      "new": "Neues Buch",
+      "uploadJson": "JSON laden",
+      "manualInput": "Text einfügen / schreiben",
+      "navigation": "Neues Buch",
+      "step1": "1. Wähle die Optionen und kopiere den Prompt. Füge ihn in deine KI ein.",
+      "step2": "2. Kopiere die Antwort der KI (das vollständige JSON) und füge sie hier ein.",
+      "optionLevel": "Niveau",
+      "optionStyle": "Stil",
+      "optionLength": "Länge",
+      "everydayVocab": "Alltagsvokabular (häufige und wiederholte Wörter)",
+      "topicPlaceholder": "Thema (optional). Wenn leer, wählt die KI eines aus",
+      "copyPrompt": "Prompt kopieren",
+      "promptCopied": "Prompt kopiert. Füge ihn in deine KI ein.",
+      "jsonPlaceholder": "Füge hier die Antwort der KI ein",
+      "paste": "Einfügen",
+      "save": "Geschichte speichern",
+      "invalidJson": "Die Geschichte konnte nicht gespeichert werden",
+      "savedWithMissing": "Geschichte gespeichert. Wörter ohne Vokabeln:",
+      "targetLang": "Sprache, die du lernst",
+      "nativeLang": "Übersetzungssprache",
+      "style": {
+        "casual": "Locker",
+        "formal": "Formell",
+        "mixed": "Gemischt"
+      },
+      "length": {
+        "short": "Kurz (~4 S.)",
+        "medium": "Mittel (~7 S.)",
+        "long": "Lang (10 S.)"
+      }
+    },
+    "reading": {
+      "page": "Seite",
+      "showTranslation": "Übersetzung anzeigen",
+      "hideTranslation": "Übersetzung ausblenden",
+      "notRegistered": "Wort nicht im Vokabular dieser Geschichte eingetragen",
+      "notFound": "Geschichte nicht gefunden."
+    }
   },
   "settings": {
     "navigation": "Einstellungen",
@@ -34,6 +79,7 @@
     "newDeck": "Neuer Stapel"
   },
   "deck": {
+    "multipleDecksTitle": "Kombinierte Stapel",
     "edit": {
       "form": "Karte bearbeiten",
       "title": "Stapel bearbeiten",
@@ -64,11 +110,13 @@
   },
   "general": {
     "getCameraPermiss": "Kamerazugriff erlauben",
+    "searchPlaceholder": "Suchen",
     "accept": "Akzeptieren",
     "cancel": "Abbrechen",
     "save": "Speichern",
     "back": "Zurück",
     "next": "Weiter",
+    "prev": "Zurück",
     "finish": "Fertig",
     "total": "Gesamt:",
     "start": "Start",

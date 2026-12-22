@@ -70,7 +70,9 @@ export default function BookReaderScreen() {
   const headerRight = () => (
     <Pressable onPress={() => setShowSpanish((v) => !v)} hitSlop={8}>
       <Text style={{ color: theme.colors.primary, fontWeight: "600" }}>
-        {showSpanish ? t("books.hideES") : t("books.reading.showText")}
+        {showSpanish
+          ? t("books.reading.hideTranslation")
+          : t("books.reading.showTranslation")}
       </Text>
     </Pressable>
   );
@@ -90,7 +92,7 @@ export default function BookReaderScreen() {
       <View style={globalStyles.container}>
         <Stack.Screen options={screenOptions} />
         <Text style={{ color: theme.colors.textSecondary }}>
-          {t("books.notFound")}
+          {t("books.reading.notFound")}
         </Text>
       </View>
     );
@@ -206,7 +208,7 @@ export default function BookReaderScreen() {
           >
             {info.translations.length
               ? info.translations.join(" · ")
-              : t("books.notRegistered")}
+              : t("books.reading.notRegistered")}
           </Text>
 
           {!!active.sentence && (

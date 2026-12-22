@@ -4,8 +4,53 @@
     "title": "Baralhos",
     "emptyDeck": "Nenhum baralho disponível",
     "askDeleteDeck": "Tem certeza de que deseja excluir este baralho?",
-    "searchPlaceholder": "Pesquisar",
-    "selectDeck": "Selecione os baralhos para estudar"
+    "selectDeck": "Selecione os baralhos para estudar",
+    "newDeck": "Novo baralho"
+  },
+  "books": {
+    "navigation": "Livros",
+    "title": "Livros",
+    "emptyBooks": "Nenhum livro disponível",
+    "askDeleteBook": "Tem certeza de que deseja excluir este livro?",
+    "newBook": {
+      "new": "Novo livro",
+      "uploadJson": "Carregar JSON",
+      "manualInput": "Colar / Escrever texto",
+      "navigation": "Novo livro",
+      "step1": "1. Escolha as opções e copie o prompt. Cole-o na sua IA.",
+      "step2": "2. Copie a resposta da IA (o JSON completo) e cole-a aqui.",
+      "optionLevel": "Nível",
+      "optionStyle": "Estilo",
+      "optionLength": "Tamanho",
+      "everydayVocab": "Vocabulário cotidiano (palavras frequentes e repetidas)",
+      "topicPlaceholder": "Tema (opcional). Se deixar vazio, a IA escolhe um",
+      "copyPrompt": "Copiar prompt",
+      "promptCopied": "Prompt copiado. Cole-o na sua IA.",
+      "jsonPlaceholder": "Cole aqui a resposta da IA",
+      "paste": "Colar",
+      "save": "Salvar história",
+      "invalidJson": "Não foi possível salvar a história",
+      "savedWithMissing": "História salva. Palavras sem vocabulário:",
+      "targetLang": "Idioma que você estuda",
+      "nativeLang": "Idioma de tradução",
+      "style": {
+        "casual": "Casual",
+        "formal": "Formal",
+        "mixed": "Misto"
+      },
+      "length": {
+        "short": "Curta (~4 págs.)",
+        "medium": "Média (~7 págs.)",
+        "long": "Longa (10 págs.)"
+      }
+    },
+    "reading": {
+      "page": "Página",
+      "showTranslation": "Mostrar tradução",
+      "hideTranslation": "Ocultar tradução",
+      "notRegistered": "Palavra não registrada no vocabulário desta história",
+      "notFound": "História não encontrada."
+    }
   },
   "settings": {
     "navigation": "Configurações",
@@ -34,6 +79,7 @@
     "newDeck": "Novo baralho"
   },
   "deck": {
+    "multipleDecksTitle": "Baralhos combinados",
     "edit": {
       "form": "Editar cartão",
       "title": "Editar baralho",
@@ -64,11 +110,13 @@
   },
   "general": {
     "getCameraPermiss": "Permitir acesso à câmera",
+    "searchPlaceholder": "Pesquisar",
     "accept": "Aceitar",
     "cancel": "Cancelar",
     "save": "Salvar",
     "back": "Voltar",
     "next": "Próximo",
+    "prev": "Anterior",
     "finish": "Concluir",
     "total": "Total:",
     "start": "Começar",

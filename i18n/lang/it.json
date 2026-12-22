@@ -4,8 +4,53 @@
     "title": "Mazzi",
     "emptyDeck": "Nessun mazzo disponibile",
     "askDeleteDeck": "Sei sicuro di voler eliminare questo mazzo?",
-    "searchPlaceholder": "Cerca",
-    "selectDeck": "Seleziona i mazzi da studiare"
+    "selectDeck": "Seleziona i mazzi da studiare",
+    "newDeck": "Nuovo mazzo"
+  },
+  "books": {
+    "navigation": "Libri",
+    "title": "Libri",
+    "emptyBooks": "Nessun libro disponibile",
+    "askDeleteBook": "Sei sicuro di voler eliminare questo libro?",
+    "newBook": {
+      "new": "Nuovo libro",
+      "uploadJson": "Carica JSON",
+      "manualInput": "Incolla / Scrivi testo",
+      "navigation": "Nuovo libro",
+      "step1": "1. Scegli le opzioni e copia il prompt. Incollalo nella tua IA.",
+      "step2": "2. Copia la risposta dell'IA (il JSON completo) e incollala qui.",
+      "optionLevel": "Livello",
+      "optionStyle": "Stile",
+      "optionLength": "Lunghezza",
+      "everydayVocab": "Vocabolario quotidiano (parole frequenti e ripetute)",
+      "topicPlaceholder": "Argomento (opzionale). Se lasciato vuoto, l'IA ne sceglie uno",
+      "copyPrompt": "Copia prompt",
+      "promptCopied": "Prompt copiato. Incollalo nella tua IA.",
+      "jsonPlaceholder": "Incolla qui la risposta dell'IA",
+      "paste": "Incolla",
+      "save": "Salva storia",
+      "invalidJson": "Impossibile salvare la storia",
+      "savedWithMissing": "Storia salvata. Parole senza vocabolario:",
+      "targetLang": "Lingua che stai studiando",
+      "nativeLang": "Lingua di traduzione",
+      "style": {
+        "casual": "Informale",
+        "formal": "Formale",
+        "mixed": "Misto"
+      },
+      "length": {
+        "short": "Breve (~4 pag.)",
+        "medium": "Media (~7 pag.)",
+        "long": "Lunga (10 pag.)"
+      }
+    },
+    "reading": {
+      "page": "Pagina",
+      "showTranslation": "Mostra traduzione",
+      "hideTranslation": "Nascondi traduzione",
+      "notRegistered": "Parola non registrata nel vocabolario di questa storia",
+      "notFound": "Storia non trovata."
+    }
   },
   "settings": {
     "navigation": "Impostazioni",
@@ -34,6 +79,7 @@
     "newDeck": "Nuovo mazzo"
   },
   "deck": {
+    "multipleDecksTitle": "Mazzi combinati",
     "edit": {
       "form": "Modifica carta",
       "title": "Modifica mazzo",
@@ -64,11 +110,13 @@
   },
   "general": {
     "getCameraPermiss": "Consenti l'accesso alla fotocamera",
+    "searchPlaceholder": "Cerca",
     "accept": "Accetta",
     "cancel": "Annulla",
     "save": "Salva",
     "back": "Indietro",
     "next": "Avanti",
+    "prev": "Precedente",
     "finish": "Fine",
     "total": "Totale:",
     "start": "Inizia",

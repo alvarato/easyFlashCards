@@ -42,19 +42,14 @@
         "short": "Corta (~4 págs.)",
         "medium": "Media (~7 págs.)",
         "long": "Larga (10 págs.)"
-      },
-
-      "showES": "Mostrar ES",
-      "hideES": "Ocultar ES",
-      "page": "Página",
-      "prev": "← Anterior",
-      "next": "Siguiente →",
-      "notRegistered": "Palabra no registrada en el vocabulario de esta historia",
-      "notFound": "No se encontró la historia."
+      }
     },
     "reading": {
-      "page": "pagina",
-      "showText": "Ver Traduccion"
+      "page": "Página",
+      "showTranslation": "Ver traducción",
+      "hideTranslation": "Ocultar traducción",
+      "notRegistered": "Palabra no registrada en el vocabulario de esta historia",
+      "notFound": "No se encontró la historia."
     }
   },
   "settings": {
@@ -84,6 +79,7 @@
     "newDeck": "Nuevo mazo"
   },
   "deck": {
+    "multipleDecksTitle":"Mazos combinados",
     "edit": {
       "form": "Editar tarjeta",
       "title": "Editar mazo",
