@@ -131,6 +131,22 @@ export function initDatabase() {
     currentVersion = 5;
     db.execSync(`PRAGMA user_version = 5;`);
   }
+
+  // Version 6: Saved AI prompt configurations per feature block (deck, book, future blocks)
+  // Storing config as JSON keeps the schema extensible without future migrations.
+  if (currentVersion < 6) {
+    db.execSync(`
+      CREATE TABLE IF NOT EXISTS ai_configs (
+        block TEXT PRIMARY KEY,
+        config TEXT NOT NULL,
+        updatedAt TEXT DEFAULT (datetime('now'))
+      );
+    `);
+
+    console.log("🤖 AI configs table created.");
+    currentVersion = 6;
+    db.execSync(`PRAGMA user_version = 6;`);
+  }
 }
 
 // 🚨 Runs on module import, guaranteeing the tables are ready

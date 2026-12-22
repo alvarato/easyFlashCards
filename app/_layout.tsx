@@ -1,12 +1,13 @@
 import "@/components/db/initDB";
 
 import i18n from "@/i18n";
+import { DarkTheme, ThemeProvider } from "@react-navigation/native";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { StatusBar } from "expo-status-bar";
+import * as SystemUI from "expo-system-ui";
 import { useEffect, useState } from "react";
 import { I18nextProvider } from "react-i18next";
-import { View } from "react-native";
 import "react-native-reanimated";
 
 import { AlertProvider } from "@/components/shared/alerts/AlertProvider";
@@ -17,6 +18,19 @@ import { getSettings } from "@/components/db/settingsDB";
 export { ErrorBoundary } from "expo-router";
 
 SplashScreen.preventAutoHideAsync();
+SystemUI.setBackgroundColorAsync(theme.colors.background).catch(() => {});
+
+const APP_NAVIGATION_THEME = {
+  ...DarkTheme,
+  colors: {
+    ...DarkTheme.colors,
+    background: theme.colors.background,
+    card: theme.colors.background,
+    text: theme.colors.textPrimary,
+    border: theme.colors.border,
+    primary: theme.colors.primary,
+  },
+};
 
 export const unstable_settings = {
   anchor: "(tabs)",
@@ -61,11 +75,11 @@ export default function RootLayout() {
     );
   }
 
-  // 3. Splash terminado -> app normal
+  // 3. Splash finished -> main app
   return (
     <I18nextProvider i18n={i18n}>
-      <AlertProvider>
-        <View style={{ flex: 1, backgroundColor: theme.colors.background }}>
+      <ThemeProvider value={APP_NAVIGATION_THEME}>
+        <AlertProvider>
           <StatusBar style="light" />
           <Stack
             screenOptions={{
@@ -81,8 +95,8 @@ export default function RootLayout() {
               options={{ presentation: "modal", title: "Modal" }}
             />
           </Stack>
-        </View>
-      </AlertProvider>
+        </AlertProvider>
+      </ThemeProvider>
     </I18nextProvider>
   );
 }

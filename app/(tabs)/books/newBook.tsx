@@ -13,9 +13,11 @@ import {
   STYLES,
 } from "@/components/books/bookPrompt";
 import { parseBookJson } from "@/components/books/bookValidation";
+import { getAiConfig, saveAiConfig } from "@/components/db/aiConfigDB";
 import { createBook } from "@/components/db/booksDB";
 import CustomButton from "@/components/shared/utils/CustomButton";
-import CustomSelect from "@/components/shared/utils/CustomSelect"; // ajusta la ruta si es distinta
+import CustomSelect from "@/components/shared/utils/CustomSelect";
+import { OptionRow } from "@/components/shared/utils/OptionRow";
 import { globalStyles } from "@/styles/Styles";
 import { theme } from "@/styles/Theme";
 import { Ionicons } from "@expo/vector-icons";
@@ -37,84 +39,39 @@ const LANGUAGE_OPTIONS: OptionSelect[] = LANGUAGES.map((l) => ({
   value: l.value,
 }));
 
-// Row of selectable chips (one option active at a time)
-function OptionRow<T extends string>({
-  label,
-  options,
-  value,
-  onChange,
-  getLabel,
-}: {
-  label: string;
-  options: T[];
-  value: T;
-  onChange: (v: T) => void;
-  getLabel: (v: T) => string;
-}) {
-  return (
-    <View style={{ marginBottom: 14 }}>
-      <Text style={{ color: theme.colors.textSecondary, marginBottom: 6 }}>
-        {label}
-      </Text>
-      <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
-        {options.map((option) => {
-          const selected = option === value;
-          return (
-            <Pressable
-              key={option}
-              onPress={() => onChange(option)}
-              style={{
-                paddingVertical: 8,
-                paddingHorizontal: 14,
-                borderRadius: 20,
-                borderWidth: 1,
-                borderColor: theme.colors.primary,
-                backgroundColor: selected
-                  ? theme.colors.primary
-                  : "transparent",
-              }}
-            >
-              <Text
-                style={{
-                  color: selected
-                    ? theme.colors.background
-                    : theme.colors.textSecondary,
-                  fontWeight: selected ? "700" : "400",
-                }}
-              >
-                {getLabel(option)}
-              </Text>
-            </Pressable>
-          );
-        })}
-      </View>
-    </View>
-  );
-}
-
 export default function NewBookScreen() {
   const { t } = useTranslation();
   const router = useRouter();
-  const [options, setOptions] = useState<BookOptions>(DEFAULT_BOOK_OPTIONS);
+  const [options, setOptions] = useState<BookOptions>(() => ({
+    ...getAiConfig("book", DEFAULT_BOOK_OPTIONS),
+    topic: "",
+  }));
   const [json, setJson] = useState("");
 
   const setOption = <K extends keyof BookOptions>(
     key: K,
     value: BookOptions[K],
-  ) => setOptions((prev) => ({ ...prev, [key]: value }));
+  ) => {
+    const next = { ...options, [key]: value };
+    setOptions(next);
+    if (key !== "topic") {
+      saveAiConfig("book", { ...next, topic: "" });
+    }
+  };
 
-  // Si eliges el idioma que ya está en el otro select, se intercambian
+  // Swap languages automatically if the user picks the same one on both sides
   const handleLanguage = (
     key: "targetLang" | "nativeLang",
     v: string | number,
   ) => {
     const lang = v as BookLanguage;
     const otherKey = key === "targetLang" ? "nativeLang" : "targetLang";
-    setOptions((prev) =>
-      prev[otherKey] === lang
-        ? { ...prev, [key]: lang, [otherKey]: prev[key] }
-        : { ...prev, [key]: lang },
-    );
+    const next =
+      options[otherKey] === lang
+        ? { ...options, [key]: lang, [otherKey]: options[key] }
+        : { ...options, [key]: lang };
+    setOptions(next);
+    saveAiConfig("book", { ...next, topic: "" });
   };
 
   const inputStyle = {

@@ -64,6 +64,7 @@
   },
   "newDeck": {
     "navigation": "Novo baralho",
+    "generateWithAI": "Gerar com IA",
     "scanQR": "Escanear código QR",
     "createDeck": "Criar baralho:",
     "askCancelDeck": "Tem certeza de que deseja cancelar a criação do baralho?",
@@ -76,7 +77,34 @@
     },
     "deckCreated": "Baralho criado com sucesso!",
     "readCsv": "Importar CSV",
-    "newDeck": "Novo baralho"
+    "newDeck": "Novo baralho",
+    "ai": {
+      "step1": "1. Escolha as opções e copie o prompt. Cole-o na sua IA.",
+      "step2": "2. Copie a resposta da IA (o CSV completo) e cole-a aqui.",
+      "frontLang": "Idioma da frente",
+      "backLang": "Idioma do verso",
+      "optionLevel": "Nível",
+      "optionAmount": "Quantidade de cartões",
+      "amountAuto": "Auto",
+      "optionParentheses": "Parte para completar ao estudar",
+      "optionParenthesesHint": "O restante do texto fica visível como dica nos dois lados.",
+      "parentheses": {
+        "none": "Cartão inteiro",
+        "mainWord": "Palavra principal",
+        "article": "Só artigo",
+        "verb": "Só verbo",
+        "custom": "Personalizado"
+      },
+      "customParenthesesPlaceholder": "Qual parte você quer digitar? (ex. só preposições)",
+      "topicPlaceholder": "Tema (opcional). Se deixar vazio, a IA escolhe um",
+      "copyPrompt": "Copiar prompt",
+      "promptCopied": "Prompt copiado. Cole-o na sua IA.",
+      "paste": "Colar",
+      "pasteAgain": "Colar outro CSV",
+      "save": "Salvar baralho",
+      "invalidCsv": "Nenhum cartão válido encontrado no CSV",
+      "cardsDetected": "{{count}} cartões detectados"
+    }
   },
   "deck": {
     "multipleDecksTitle": "Baralhos combinados",

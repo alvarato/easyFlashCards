@@ -8,6 +8,9 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
+        sceneStyle: {
+          backgroundColor: theme.colors.background,
+        },
         // 1. Estilos para la barra superior (Header)
         headerStyle: {
           backgroundColor: theme.colors.background, // Fondo del header

@@ -64,6 +64,7 @@
   },
   "newDeck": {
     "navigation": "New Deck",
+    "generateWithAI": "Generate with AI",
     "scanQR": "Scan QR Code",
     "createDeck": "Create deck:",
     "askCancelDeck": "Are you sure you want to cancel deck creation?",
@@ -76,7 +77,34 @@
     },
     "deckCreated": "Deck created successfully!",
     "readCsv": "Import CSV",
-    "newDeck": "New Deck"
+    "newDeck": "New Deck",
+    "ai": {
+      "step1": "1. Choose the options and copy the prompt. Paste it into your AI.",
+      "step2": "2. Copy the AI response (the complete CSV) and paste it here.",
+      "frontLang": "Front language",
+      "backLang": "Back language",
+      "optionLevel": "Level",
+      "optionAmount": "Number of cards",
+      "amountAuto": "Auto",
+      "optionParentheses": "Part to fill in when studying",
+      "optionParenthesesHint": "The rest of the text stays visible as a hint on both sides.",
+      "parentheses": {
+        "none": "Whole card",
+        "mainWord": "Main word",
+        "article": "Article only",
+        "verb": "Verb only",
+        "custom": "Custom"
+      },
+      "customParenthesesPlaceholder": "Which part do you want to type? (e.g. only prepositions)",
+      "topicPlaceholder": "Topic (optional). If left empty, the AI chooses one",
+      "copyPrompt": "Copy prompt",
+      "promptCopied": "Prompt copied. Paste it into your AI.",
+      "paste": "Paste",
+      "pasteAgain": "Paste another CSV",
+      "save": "Save deck",
+      "invalidCsv": "No valid cards found in the CSV",
+      "cardsDetected": "{{count}} cards detected"
+    }
   },
   "deck": {
     "multipleDecksTitle": "Combined Decks",

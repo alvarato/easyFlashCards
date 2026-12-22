@@ -5,19 +5,29 @@ import {
   getDeckById,
 } from "../db/cardsDB";
 
-type CSVRow = { front: string; back: string };
+export type CSVRow = { front: string; back: string };
 
-type ParsedCSV = {
+export type ParsedCSV = {
   detectedTitle: string | null;
   rows: CSVRow[];
 };
+
+/**
+ * Strips optional markdown code fences (e.g. ```text ... ```) that AI tools often include.
+ */
+export function stripCodeFences(raw: string): string {
+  const normalized = raw.replace(/\r\n/g, "\n").trim();
+  const fenced = normalized.match(/^```[a-zA-Z0-9_-]*\n([\s\S]*?)\n```$/);
+  return fenced ? fenced[1].trim() : normalized;
+}
 
 /**
  * Parses the CSV text and separates the title (if the first row is "title,DeckName")
  * from the card rows. Doesn't create anything in the database yet.
  */
 export function parseCSV(csvText: string): ParsedCSV {
-  const lines = csvText
+  const cleaned = stripCodeFences(csvText);
+  const lines = cleaned
     .split("\n")
     .map((line) => line.trim())
     .filter((line) => line.length > 0)

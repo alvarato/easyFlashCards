@@ -6,7 +6,6 @@ import {
   getSettings,
   Settings,
 } from "@/components/db/settingsDB";
-import { DownloadPromptButton } from "@/components/DownloadPromptButton";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import CustomListCheckBox from "@/components/shared/utils/CustomListCheckbox";
 import { globalStyles } from "@/styles/Styles";
@@ -77,7 +76,6 @@ export default function SettingsScreen() {
       )}
       <Text style={textStyles.textPrimaryL}>{t("settings.languages")}</Text>
       <LanguageSwitcher />
-      <DownloadPromptButton t={t} />
     </AnimatedFeedback>
   );
 }

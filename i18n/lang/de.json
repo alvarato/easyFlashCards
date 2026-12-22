@@ -64,6 +64,7 @@
   },
   "newDeck": {
     "navigation": "Neuer Stapel",
+    "generateWithAI": "Mit KI erstellen",
     "scanQR": "QR-Code scannen",
     "createDeck": "Stapel erstellen:",
     "askCancelDeck": "Möchtest du die Erstellung des Stapels wirklich abbrechen?",
@@ -76,7 +77,34 @@
     },
     "deckCreated": "Stapel erfolgreich erstellt!",
     "readCsv": "CSV importieren",
-    "newDeck": "Neuer Stapel"
+    "newDeck": "Neuer Stapel",
+    "ai": {
+      "step1": "1. Wähle die Optionen und kopiere den Prompt. Füge ihn in deine KI ein.",
+      "step2": "2. Kopiere die Antwort der KI (das vollständige CSV) und füge sie hier ein.",
+      "frontLang": "Sprache der Vorderseite",
+      "backLang": "Sprache der Rückseite",
+      "optionLevel": "Niveau",
+      "optionAmount": "Anzahl der Karten",
+      "amountAuto": "Auto",
+      "optionParentheses": "Teil zum Ausfüllen beim Lernen",
+      "optionParenthesesHint": "Der Rest des Textes bleibt auf beiden Seiten als Hinweis sichtbar.",
+      "parentheses": {
+        "none": "Ganze Karte",
+        "mainWord": "Hauptwort",
+        "article": "Nur Artikel",
+        "verb": "Nur Verb",
+        "custom": "Benutzerdefiniert"
+      },
+      "customParenthesesPlaceholder": "Welchen Teil möchtest du eingeben? (z. B. nur Präpositionen)",
+      "topicPlaceholder": "Thema (optional). Wenn leer, wählt die KI eines aus",
+      "copyPrompt": "Prompt kopieren",
+      "promptCopied": "Prompt kopiert. Füge ihn in deine KI ein.",
+      "paste": "Einfügen",
+      "pasteAgain": "Anderes CSV einfügen",
+      "save": "Stapel speichern",
+      "invalidCsv": "Keine gültigen Karten im CSV gefunden",
+      "cardsDetected": "{{count}} Karten erkannt"
+    }
   },
   "deck": {
     "multipleDecksTitle": "Kombinierte Stapel",

@@ -64,6 +64,7 @@
   },
   "newDeck": {
     "navigation": "Nouveau paquet",
+    "generateWithAI": "Générer avec l'IA",
     "scanQR": "Scanner le code QR",
     "createDeck": "Créer un paquet :",
     "askCancelDeck": "Es-tu sûr de vouloir annuler la création du paquet ?",
@@ -76,7 +77,34 @@
     },
     "deckCreated": "Paquet créé avec succès !",
     "readCsv": "Importer un CSV",
-    "newDeck": "Nouveau paquet"
+    "newDeck": "Nouveau paquet",
+    "ai": {
+      "step1": "1. Choisis les options et copie le prompt. Colle-le dans ton IA.",
+      "step2": "2. Copie la réponse de l'IA (le CSV complet) et colle-la ici.",
+      "frontLang": "Langue du recto",
+      "backLang": "Langue du verso",
+      "optionLevel": "Niveau",
+      "optionAmount": "Nombre de cartes",
+      "amountAuto": "Auto",
+      "optionParentheses": "Partie à compléter en étudiant",
+      "optionParenthesesHint": "Le reste du texte reste visible comme indice des deux côtés.",
+      "parentheses": {
+        "none": "Toute la carte",
+        "mainWord": "Mot principal",
+        "article": "Article seul",
+        "verb": "Verbe seul",
+        "custom": "Personnalisé"
+      },
+      "customParenthesesPlaceholder": "Quelle partie veux-tu saisir ? (ex. seulement les prépositions)",
+      "topicPlaceholder": "Sujet (facultatif). Si laissé vide, l'IA en choisit un",
+      "copyPrompt": "Copier le prompt",
+      "promptCopied": "Prompt copié. Colle-le dans ton IA.",
+      "paste": "Coller",
+      "pasteAgain": "Coller un autre CSV",
+      "save": "Enregistrer le paquet",
+      "invalidCsv": "Aucune carte valide trouvée dans le CSV",
+      "cardsDetected": "{{count}} cartes détectées"
+    }
   },
   "deck": {
     "multipleDecksTitle": "Paquets combinés",

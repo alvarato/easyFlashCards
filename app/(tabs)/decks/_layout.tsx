@@ -16,6 +16,7 @@ export default function MazosLayout() {
     >
       <Stack.Screen name="index" options={{ title: t("home.navigation") }} />
       <Stack.Screen name="newDeck" options={{ title: t("newDeck.navigation") }} />
+      <Stack.Screen name="aiDeck" options={{ title: t("newDeck.generateWithAI") }} />
     </Stack>
   );
 }
