@@ -147,3 +147,7 @@ vite.config.ts.timestamp-*
 
 expo-env.d.ts
 # @end expo-cli
+
+# Expo CNG: native folders are generated from app.json on prebuild / EAS Build
+/android
+/ios
