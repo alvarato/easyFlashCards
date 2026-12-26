@@ -3,6 +3,10 @@ import { Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 import { useTranslation } from "react-i18next";
 
+export const unstable_settings = {
+  initialRouteName: "decks",
+};
+
 export default function TabLayout() {
   const { t } = useTranslation();
   return (
